@@ -68,7 +68,7 @@ not let the character move.)
 ## Travel matrix
 
 A verification tool, hidden by default: add `"show_travel_matrix": true` to
-`05_Script_e_Mod_Sviluppo/tool_settings.json` to show the button. First full run (21 Oct):
+`toolkit/tool_settings.json` to show the button. First full run (21 Oct):
 100 of 100 trips in 31 minutes, no crash, every matrix cell OK.
 
 "Run travel matrix" in the F5 panel (`travel_matrix.py`) travels automatically to every visible

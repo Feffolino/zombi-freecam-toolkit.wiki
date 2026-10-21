@@ -9,7 +9,7 @@
 - [ffmpeg](https://ffmpeg.org/) for the Cutscenes section (on the PATH, in `C:\ffmpeg\bin`, or
   `"ffmpeg"` in `tool_settings.json`). Videos are converted into `videos/` (`"video_dir"`).
 - Default game folder: `C:\Program Files\ZOMBI\ZOMBI`. Elsewhere, set the environment variable
-  `ZOMBI_GAME_DIR`, or `"game_dir"` in `05_Script_e_Mod_Sviluppo/tool_settings.json`
+  `ZOMBI_GAME_DIR`, or `"game_dir"` in `toolkit/tool_settings.json`
   (read by `game_paths.py`, used by every script and test).
 - Saves are copied before every trip from `Saved Games\Ubisoft\ZombiU`. If your copy keeps
   them elsewhere, list the folders in `"save_dirs"` in `tool_settings.json`
@@ -20,7 +20,7 @@
 The F3 HUD shows resource names from a catalogue built from your own game archives:
 
 ```
-py -3.11 -X utf8 05_Script_e_Mod_Sviluppo/audit_unused_content.py
+py -3.11 -X utf8 toolkit/audit_unused_content.py
 ```
 
 Without it the HUD still works and shows "Name not in the catalogue".
@@ -29,7 +29,7 @@ Without it the HUD still works and shows "Name not in the catalogue".
 
 1. Start ZOMBI and load a save.
 2. Run `Start_FreeCam.bat`. It checks Python, the game hashes and the required files,
-   then attaches `05_Script_e_Mod_Sviluppo/FreeCam.py` to the running game.
+   then attaches `toolkit/FreeCam.py` to the running game.
    `Start_FreeCam.bat --check` runs the checks only.
 3. Press F1 in game. F10 closes the tool and restores the original code.
 
@@ -78,11 +78,11 @@ Converted maps go to `ZOMBI_WIIU_IMPORT_DIR` / `"wiiu_import_dir"`
 then run:
 
 ```
-py -3.11 -X utf8 05_Script_e_Mod_Sviluppo/extract_wiiu_assets.py
-py -3.11 -X utf8 05_Script_e_Mod_Sviluppo/compare_wiiu_versions.py
-py -3.11 -X utf8 05_Script_e_Mod_Sviluppo/wiiu_scene_import.py learn
-py -3.11 -X utf8 05_Script_e_Mod_Sviluppo/wiiu_scene_import.py validate
-py -3.11 -X utf8 05_Script_e_Mod_Sviluppo/wiiu_scene_import.py build-map Bunker
+py -3.11 -X utf8 toolkit/extract_wiiu_assets.py
+py -3.11 -X utf8 toolkit/compare_wiiu_versions.py
+py -3.11 -X utf8 toolkit/wiiu_scene_import.py learn
+py -3.11 -X utf8 toolkit/wiiu_scene_import.py validate
+py -3.11 -X utf8 toolkit/wiiu_scene_import.py build-map Bunker
 Install_WiiU_Maps.bat install
 ```
 
