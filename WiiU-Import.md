@@ -23,7 +23,7 @@ You need your own dump; see [Getting started](Getting-Started) for the commands.
 4. `wiiu_scene_import.py build-map <Map>`: builds the map (worlds `_LA` + collisions, and
    `_LGT` with lightmap + `_VFX` objects merged into the light world) as new
    `Wor_<key>_0.lin.bfz` archives with a manifest of hashes and provenance.
-5. `Installa_Mappe_WiiU.bat install`: copies only new, hash-verified archives into `Data`;
+5. `Install_WiiU_Maps.bat install`: copies only new, hash-verified archives into `Data`;
    `uninstall` removes exactly those.
 
 ## Format differences

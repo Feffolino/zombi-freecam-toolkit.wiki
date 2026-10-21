@@ -28,9 +28,9 @@ Without it the HUD still works and shows "Name not in the catalogue".
 ## Launch
 
 1. Start ZOMBI and load a save.
-2. Run `Avvia_FreeCam.bat`. It checks Python, the game hashes and the required files,
+2. Run `Start_FreeCam.bat`. It checks Python, the game hashes and the required files,
    then attaches `05_Script_e_Mod_Sviluppo/FreeCam.py` to the running game.
-   `Avvia_FreeCam.bat --check` runs the checks only.
+   `Start_FreeCam.bat --check` runs the checks only.
 3. Press F1 in game. F10 closes the tool and restores the original code.
 
 ## Hotkeys
@@ -83,7 +83,7 @@ py -3.11 -X utf8 05_Script_e_Mod_Sviluppo/compare_wiiu_versions.py
 py -3.11 -X utf8 05_Script_e_Mod_Sviluppo/wiiu_scene_import.py learn
 py -3.11 -X utf8 05_Script_e_Mod_Sviluppo/wiiu_scene_import.py validate
 py -3.11 -X utf8 05_Script_e_Mod_Sviluppo/wiiu_scene_import.py build-map Bunker
-Installa_Mappe_WiiU.bat install
+Install_WiiU_Maps.bat install
 ```
 
 `build-map` builds the environment, the lighting world (lightmaps and effects) and updates the
